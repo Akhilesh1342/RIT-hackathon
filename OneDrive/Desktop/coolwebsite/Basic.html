@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A-Stacks | Digital Creator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>A-Stacks</h1>
+      <p>AI Wizard | Front-End Dev | Gym Bro</p>
+    </div>
+  </header>
+
+  <section class="about container">
+    <h2>About Me</h2>
+    <p>Hey there! I'm Akhilesh. I turn ideas into clean, interactive websites. I love building AI tools, working out, and eating paneer 🍽️.</p>
+  </section>
+
+  <section class="projects container">
+    <h2>Projects</h2>
+    <ul>
+      <li><strong>Diabetes Predictor:</strong> A health bot for diabetes prevention</li>
+      <li><strong>This Website:</strong> Built with HTML/CSS </li>
+    </ul>
+  </section>
+
+  <section class="contact container">
+    <h2>Contact</h2>
+    <p>📧 a.stacks@example.com</p>
+    <p>🌐 <a href="https://github.com/yourgithub" target="_blank">github.com/yourgithub</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 A-Stacks. Built with love and semicolons.</p>
+  </footer>
+<button onclick="openModal()" class="btn">Open Popup</button>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h3>Welcome, Guys!</h3>
+    <p>Hope you are having a Good time at my website!</p>
+  </div>
+</div>
+<script>
+  function openModal() {
+    document.getElementById("modal").style.display = "flex";
+  }
+
+  function closeModal() {
+    document.getElementById("modal").style.display = "none";
+  }
+</script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<section class="about container" data-aos="fade-up">
+  <section class="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+      <img src="images/healthcare.png" alt="Diabetes Predictor" />
+      <div class="overlay">Diabetes Predictor</div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/chatbot.png" alt="Chatbot" />
+      <div class="overlay">Symptom Chatbot</div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/portfolio.png" alt="Portfolio" />
+      <div class="overlay">Personal Portfolio</div>
+    </div>
+  </section>
+
+</body>
+</html>
